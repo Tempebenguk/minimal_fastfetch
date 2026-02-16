@@ -7,7 +7,7 @@ Base inspired by **Caelestia Fastfetch**, with added modules and OS age.
 
 ## Preview
 
-<img src="https://github.com/user-attachments/assets/5264a2dc-6c37-4b08-b139-c796ff50db55" width="100%" alt="preview"/>
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/42aa37a5-ebc1-4c0b-8831-14c65266d448" />
 
 ---
 
